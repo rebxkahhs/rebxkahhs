@@ -50,7 +50,26 @@ My personal interests include transforming complex datasets into understandable 
 
 Network analysis of the Emilio Segrè Visual Archives at the American Institute of Physics. Examines relationships between archival records, topic representation, and subject metadata through a bipartite network approach.
 
+<p align="center">
+  <a href="https://github.com/rebxkahhs/esva-network-analysis">
+    <img src="https://raw.githubusercontent.com/rebxkahhs/esva-network-analysis/main/network_sample.png" width="100%" alt="ESVA archival record-topic network visualization">
+  </a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/rebxkahhs/esva-network-analysis">
+    <img src="https://raw.githubusercontent.com/rebxkahhs/esva-network-analysis/main/degree_distributions.png" width="48%" alt="Network degree distributions">
+  </a>
+  <a href="https://github.com/rebxkahhs/esva-network-analysis">
+    <img src="https://raw.githubusercontent.com/rebxkahhs/esva-network-analysis/main/top_topics_content.png" width="48%" alt="Most frequent content topics">
+  </a>
+</p>
+
+**Tools:** Python · Network Analysis · Data Visualization
+
 `Python` `Network Analysis` `Data Visualization`
+
+[Explore the repository →](https://github.com/rebxkahhs/esva-network-analysis) · [View interactive project →](https://rebxkahhs.github.io/esva-network-analysis/index.html)
 
 ### 02 / BUSINESS & EXPERIMENTAL ANALYTICS
 
