@@ -52,7 +52,10 @@ Network analysis of the Emilio Segrè Visual Archives at the American Institute 
 
 <p align="center">
   <a href="https://github.com/rebxkahhs/esva-network-analysis">
-    <img src="https://raw.githubusercontent.com/rebxkahhs/esva-network-analysis/main/network_sample.png" width="100%" alt="ESVA archival record-topic network visualization">
+    <img src="https://raw.githubusercontent.com/rebxkahhs/esva-network-analysis/main/degree_distributions.png" width="48%" alt="Network degree distributions">
+  </a>
+  <a href="https://github.com/rebxkahhs/esva-network-analysis">
+    <img src="https://raw.githubusercontent.com/rebxkahhs/esva-network-analysis/main/top_topics_content.png" width="48%" alt="Most frequent content topics">
   </a>
 </p>
 
