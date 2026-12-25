@@ -56,9 +56,7 @@ Network analysis of the Emilio Segrè Visual Archives at the American Institute 
   </a>
 </p>
 
-**Tools:** Python · Network Analysis · Data Visualization
-
-`Python` `Network Analysis` `Data Visualization`
+**Tools:** `Python` `Network Analysis` `Data Visualization`
 
 [Explore the repository →](https://github.com/rebxkahhs/esva-network-analysis) · [View interactive project →](https://rebxkahhs.github.io/esva-network-analysis/index.html)
 
