@@ -1,54 +1,99 @@
+<div align="left">
+
 # Rebekah Song
 ### Data Analytics | Data Visualization | Machine Learning | Applied Research
 
-I am an undergraduate student at the University of Washington, double majoring in Law, Economics & Public Policy (LEPP) and Data Visualization.
+**University of Washington** · Undergraduate Researcher
 
-My work focuses on using data analytics, visualization, spatial machine learning methods, and computational research to understand complex systems and communicate meaningful insights.
+I am an undergraduate student at the University of Washington, double majoring in Law, Economics & Public Policy (LEPP) and Data Visualization. My work focuses on the intersection of using data analytics, visualization, spatial machine learning methods, and computational research to understand complex systems and communicate meaningful insights. 
 
-I am interested in the intersection of data-driven decision-making, public policy, business analytics, urban development, and historical research.
+My personal interests include transforming complex datasets into understandable and accessible insights that support research, decision-making frameworks, and public policy.
 
-### Technical Skills
+[Portfolio](https://rebxkahhs.github.io/) · [GitHub](https://github.com/rebxkahhs) · [LinkedIn](https://www.linkedin.com/in/rebekah-songg/)
 
-| Category | Tools & Technologies |
-|---|---|
-| Data Analysis | R, RStudio, Python, SQL |
-| Data Visualization | Tableau, ggplot2, Matplotlib |
-| Geospatial Analysis | ArcGIS Pro, ArcGIS Online |
-| Network Analysis | igraph, bipartite networks |
-| Research & Computing | Jupyter Notebook, Git, GitHub |
+</div>
 
-*Skill levels vary by tool; see individual project documentation for demonstrated applications.*
+---
 
-### Featured Projects
+## AREAS OF FOCUS
 
-**1. Mapping Historical Scientific Knowledge**
-- Network analysis of the American Institute of Physics' Emilio Segrè Visual Archives.
-- Examines archival metadata, topic representation, and network structure.
-- Tools: Python, Jupyter Notebook, Network Analysis.
-- [View Project](https://github.com/rebxkahhs/esva-network-analysis)
+| Data & Business Analytics | Research & Computational Methods |
+|:---|:---|
+| Business Intelligence | Network Analysis |
+| Statistical Analysis | Multimodal AI |
+| Data Visualization | Digital Humanities |
+| GIS & Spatial Analytics | Historical Data |
 
-**2. E-Commerce A/B Testing**
-- Evaluates whether a "Trending Now" product card influences add-to-cart behavior.
-- Applies experimental analysis to a business decision-making problem.
-- [View Project](https://github.com/rebxkahhs/trending-now-ab-test)
+## TECHNICAL TOOLKIT
 
-**3. Multimodal AI & Archival Research**
-- Research on multimodal AI, historical archives, and the recovery of underrepresented scientific communities.
-- In collaboration with the American Institute of Physics and the Lab for Computing Cultural Heritage.
-- [View Repository](https://github.com/rebxkahhs/hdssi26_aip)
+**Programming & Analysis**
 
-### Research & Academic Interests
+`Python` `R` `SQL` `Jupyter Notebook`
+
+**Visualization & Geospatial**
+
+`Tableau` `ggplot2` `ArcGIS Pro` `ArcGIS Online`
+
+**Research & Development**
+
+`Git` `GitHub` `RStudio` `igraph`
+
+*Tools reflect a range of experience levels; see individual projects for demonstrated applications.*
+
+---
+
+## SELECTED PROJECTS
+
+### 01 / HISTORICAL DATA & NETWORK SCIENCE
+
+**[Mapping Historical Scientific Knowledge](https://github.com/rebxkahhs/esva-network-analysis)**
+
+Network analysis of the Emilio Segrè Visual Archives at the American Institute of Physics. Examines relationships between archival records, topic representation, and subject metadata through a bipartite network approach.
+
+`Python` `Network Analysis` `Data Visualization`
+
+### 02 / BUSINESS & EXPERIMENTAL ANALYTICS
+
+**[E-Commerce A/B Testing](https://github.com/rebxkahhs/trending-now-ab-test)**
+
+An experimental analysis examining whether a "Trending Now" product card influences add-to-cart behavior. Connects analytical methods with practical e-commerce decision-making.
+
+`Python` `A/B Testing` `Business Analytics`
+
+### 03 / MULTIMODAL AI & DIGITAL HUMANITIES
+
+**[AIP Multimodal Research](https://github.com/rebxkahhs/hdssi26_aip)**
+
+Research involving multimodal AI and archival collections, with an interest in representation, metadata quality, and the interpretation of historical scientific materials. In collaboration with the American Institute of Physics and the Lab for Computing Cultural Heritage, I am specifically looking into the recovery of underrepresented scientific communities, such as women physicists. 
+
+`Python` `Multimodal AI` `Digital Humanities`
+
+### 04 / GIS & URBAN ANALYTICS
+
+**[Smart Cities & Urban Infrastructure](YOUR_GIS_PROJECT_URL)**
+
+Explores the relationship between urban infrastructure, technological efficiency, social sustainability, and community-centered data feedback systems.
+
+`ArcGIS` `GIS` `Urban Analytics`
+
+---
+
+## RESEARCH & ACADEMIC INTERESTS
 
 - Data-driven decision-making
 - Business intelligence and analytics
-- GIS and urban analytics
-- Historical data and archival representation
+- Geospatial analysis and urban development
 - Network science and computational social science
+- Historical data and archival representation
 - Responsible applications of AI
 
-### Connect
+---
 
-- **Portfolio:** [rebxkahhs.github.io](https://rebxkahhs.github.io/)
-- **GitHub:** [github.com/rebxkahhs](https://github.com/rebxkahhs)
-- **LinkedIn:** (https://www.linkedin.com/in/rebekah-songg/)
+## CONNECT
+
+Interested in data analytics, applied research, visualization, and interdisciplinary collaboration.
+
+**Portfolio:** https://rebxkahhs.github.io/
+
+**LinkedIn:** https://www.linkedin.com/in/rebekah-songg/
 
