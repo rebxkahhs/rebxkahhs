@@ -66,7 +66,7 @@ Network analysis of the Emilio Segrè Visual Archives at the American Institute 
 
 An experimental analysis examining whether a "Trending Now" product card influences add-to-cart behavior. Connects analytical methods with practical e-commerce decision-making.
 
-`Python` `A/B Testing` `Business Analytics`
+**Tools:** `Python` `A/B Testing` `Business Analytics`
 
 ### 03 / MULTIMODAL AI & DIGITAL HUMANITIES
 
@@ -74,7 +74,7 @@ An experimental analysis examining whether a "Trending Now" product card influen
 
 Research involving multimodal AI and archival collections, with an interest in representation, metadata quality, and the interpretation of historical scientific materials. In collaboration with the American Institute of Physics and the Lab for Computing Cultural Heritage, I am specifically looking into the recovery of underrepresented scientific communities, such as women physicists. 
 
-`Python` `Multimodal AI` `Digital Humanities`
+**Tools:** `Python` `Multimodal AI` `Digital Humanities`
 
 ### 04 / GIS & URBAN ANALYTICS
 
@@ -82,7 +82,7 @@ Research involving multimodal AI and archival collections, with an interest in r
 
 Explores the relationship between urban infrastructure, technological efficiency, social sustainability, and community-centered data feedback systems.
 
-`ArcGIS` `GIS` `Urban Analytics`
+**Tools:** `ArcGIS` `GIS` `Urban Analytics`
 
 ---
 
