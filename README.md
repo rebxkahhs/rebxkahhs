@@ -5,9 +5,9 @@
 
 **University of Washington** · Undergraduate Researcher
 
-I am an undergraduate student at the University of Washington, double majoring in Law, Economics & Public Policy (LEPP) and Data Visualization. My work focuses on the intersection of using data analytics, visualization, spatial machine learning methods, and computational research to understand complex systems and communicate meaningful insights. 
+I am a senior undergraduate at the University of Washington, double majoring in Law, Economics & Public Policy (LEPP) and Data Visualization. My work experience focuses on the intersection of using data analytics, visualization, spatial machine learning methods, and computational research to understand interdisciplinary systems and communicate meaningful insights. 
 
-My personal interests include transforming complex datasets into understandable and accessible insights that support research, decision-making frameworks, and public policy.
+My personal interests include transforming complex datasets into understandable and accessible insights that support decision-making frameworks and public policy.
 
 [Portfolio](https://rebxkahhs.github.io/) · [GitHub](https://github.com/rebxkahhs) · [LinkedIn](https://www.linkedin.com/in/rebekah-songg/)
 
